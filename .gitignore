@@ -1,0 +1,17 @@
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Secrets and environment variables
+.env
+.env.*
+!.env.example
+
+# Local security logs
+security_events.csv
+
+# Editor and OS files
+.vscode/
+.DS_Store
